@@ -8,11 +8,11 @@
 
 | Integrante | RM | Responsabilidade na Sprint 1 |
 |---|---|---|
-| Julia de Oliveira Silva | [RM] | 
-| Maria Eduarda Fernandes Guimarães | [RM] | 
-| Maria Fernanda Barbosa Firmo | [RM] | 
-| Eduardo Henrique Campos Silva | [RM] | 
-| Pedro Henrique Monteiro Scabio | [RM] | 
+| Julia de Oliveira Silva | [RM] | RM576345 |
+| Maria Eduarda Fernandes Guimarães | [RM] | RM576947 | 
+| Maria Fernanda Barbosa Firmo | [RM] | RM575160 |
+| Eduardo Henrique Campos Silva | [RM] | RM576932 |
+| Pedro Henrique Monteiro Scabio | [RM] | RM576607 |
 
 ## 1. Descrição do problema e contexto
 
