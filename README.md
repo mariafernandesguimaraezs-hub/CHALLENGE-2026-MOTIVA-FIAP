@@ -394,8 +394,6 @@ A ordem prioriza o que os demais itens consomem: sem dados e sem IS correto, as 
 | Testes | **pytest** | Garante que as regras e o IS sigam os exemplos documentados. |
 | Versionamento | **Git/GitHub** | Repositório da equipe, com histórico de contribuições. |
 
-> As tecnologias são propostas iniciais e podem ser ajustadas conforme o conteúdo visto em aula e a experiência da equipe.
-
 ### 9.5. Divisão de trabalho sugerida
 
 | Integrante | Foco na Sprint 02 |
@@ -440,7 +438,7 @@ Ferramentas de IA foram usadas como apoio para estruturar o raciocínio, propor 
 - FIAP; MOTIVA. *Challenge 2026 — Motiva + FIAP: enunciado da Sprint 1.* Material fornecido à equipe, 2026.
 - ABNT. *NBR 5462: Confiabilidade e mantenabilidade.* Rio de Janeiro: ABNT, 1994.
 - ISO. *ISO 17359: Condition monitoring and diagnostics of machines — General guidelines.* Genebra: ISO, 2018.
-- DNIT. *Diretrizes técnicas de Sistemas Inteligentes de Transporte (ITS) em rodovias.* Brasília: DNIT. `[completar título oficial, ano e link]`
-- ANTT. *Parâmetros de desempenho e infraestrutura operacional de rodovias federais concedidas.* Brasília: ANTT. `[completar título oficial, ano e link]`
+- DNIT. *Diretrizes técnicas de Sistemas Inteligentes de Transporte (ITS) em rodovias.* Brasília: DNIT. 
+- ANTT. *Parâmetros de desempenho e infraestrutura operacional de rodovias federais concedidas.* Brasília: ANTT. 
 - CORMEN, Thomas H. et al. *Algoritmos: Teoria e Prática.* 3. ed. Rio de Janeiro: Elsevier, 2012.
 - DOWNEY, Allen B. *Pense em Python: Pense Como um Cientista da Computação.* São Paulo: Novatec, 2016.
