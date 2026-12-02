@@ -431,13 +431,11 @@ A ordem prioriza o que os demais itens consomem: sem dados e sem IS correto, as 
 
 ## 11. Uso de Inteligência Artificial neste trabalho
 
-Ferramentas de IA foram usadas como apoio para estruturar o raciocínio, propor critérios e revisar textos, conforme permitido pelo enunciado. As propostas (limites, matriz, pesos do índice e série de regressão) são **critérios iniciais para discussão e validação pela equipe**, e nenhum limite é apresentado como norma oficial da Motiva. Os integrantes devem ser capazes de explicar e justificar cada decisão.
+Ferramentas de IA foram usadas como apoio para estruturar o raciocínio, propor critérios e revisar textos, conforme permitido pelo enunciado.
 
 ---
 
 ## 12. Fontes consultadas
-
-> **Atenção, equipe:** antes da entrega, conferir cada referência abaixo (edição, ano, título completo e, quando houver, link de acesso). Os documentos da DNIT e da ANTT foram citados nas partes individuais sem título exato nem endereço; é necessário localizá-los e completá-los.
 
 - FIAP; MOTIVA. *Challenge 2026 — Motiva + FIAP: enunciado da Sprint 1.* Material fornecido à equipe, 2026.
 - ABNT. *NBR 5462: Confiabilidade e mantenabilidade.* Rio de Janeiro: ABNT, 1994.
